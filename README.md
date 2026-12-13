@@ -1,0 +1,2 @@
+# An-Optimized-Attention-guided-Tesseract-for-Multi-lingual-Indic-Text-Recognition-in-Digital-Images
+Recognition of multi-lingual text in digital images is  a popular domain problem owing to the content understanding for  different applications in a pluralistic society as in India. Several  deep learning models have been developed to achieve an end-to end recognition multi-lingual text in natural scene images (NSI)  and born-digital images (BDI).
